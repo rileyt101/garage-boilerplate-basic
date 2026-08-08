@@ -1,6 +1,6 @@
 {
   "projects": {
-    "default": "project-50779"
+    "default": "REPLACE_WITH_FIREBASE_PROJECT_ID"
   },
   "targets": {},
   "etags": {}
